@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**rawalrohit102/rawalrohit102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Rohit Rawal
 
-Here are some ideas to get you started:
+🎓 AI Convergence Student at Jangan University, South Korea 🇰🇷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Full-Stack Development & AI.
+🚀 Building web applications and AI-powered projects.
+🌏 Originally from Nepal 🇳🇵
+
+### 🛠️ Tech Stack
+Python | JavaScript | HTML | CSS | React | Node.js | SQL
+
+### 🤖 Interests
+Artificial Intelligence | Machine Learning | Web Development
+
+### 📫 Connect
+[GitHub](https://github.com/rawalrohit102)
